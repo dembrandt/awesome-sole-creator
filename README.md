@@ -18,11 +18,15 @@
 | [OpenClipart](https://openclipart.org) | Public Domain images | Clipart, illustrations | Free |
 | [Wikimedia Commons](https://commons.wikimedia.org) | Public domain media media | Historical and documentary material | Free |
 | [OpenGameArt](https://opengameart.org) | Free / open-licensed game art and audio (check the license) | Sprites, textures, icons, music, SFX | Free |
+| [Freesound](https://freesound.org) | Open-licensed sound effects (check the license) | SFX, ambience, CC0 and CC BY | Free |
 | [Darktable](https://darktable.org) | Alternative to Lightroom | Photography, Lightroom alternative | Free |
 | [DaVinci Resolve](https://blackmagicdesign.com/products/davinciresolve) | One of the best video editors | Video production | Free / Paid |
 | [Blackmagic Camera](https://apps.apple.com/us/app/blackmagic-camera/id6449580241) | Pro camera controls for iPhone | Mobile video capture, iOS | Free |
 | [Remotion](https://www.remotion.dev) | Make videos with React | Programmatic video, motion graphics | Free / Paid |
+| [Blender](https://www.blender.org) | Full 3D suite, scriptable from the CLI | 3D renders, animation | Free |
 | [Handbrake](https://handbrake.fr) | Make videos smaller | Format conversion | Free |
+| [FFmpeg](https://ffmpeg.org) | Cut, convert and measure video and audio | Loudness, trims, contact sheets, CLI | Free |
+| [whisper.cpp](https://github.com/ggerganov/whisper.cpp) | Speech to text on your own machine | Subtitles, cutting voiceover takes, CLI | Free |
 | [Gifski](https://gif.ski) | Make gifs out of videos | High quality GIFs, Mac | Paid |
 | [OBS Studio](https://obsproject.com) | De-facto platform for streaming / live | Capture, broadcast | Free |
 | [GoPro Webcam](https://gopro.com/webcam) | GoPro as Webcam | Video calls, recording | Free |
