@@ -50,6 +50,7 @@
 | [OpenGraph.xyz](https://www.opengraph.xyz) | Preview social share cards | Open Graph debugging, previews | Free |
 | [X Card Validator](https://cards-dev.x.com/validator) | Refetch a link preview on X | Clearing a stale card after an og:image change | Free |
 | [Screaming Frog](https://screamingfrog.co.uk/seo-spider) | Crawl any website for content | SEO audits, site structure | Freemium |
+| [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for website audits and content planning | Technical SEO, structured data, link checks | Free / OSS |
 | [Google Search Console](https://search.google.com/search-console) | How Google actually sees your site | Indexing, Core Web Vitals, rich results | Free |
 | [PageSpeed Insights](https://pagespeed.web.dev) | Lighthouse with real field data | Performance, SEO, a11y scores | Free |
 | [WAVE](https://wave.webaim.org) | Spot accessibility issues on any page | WCAG issues, Chrome / Firefox | Free |
